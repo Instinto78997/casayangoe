@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casa Yangoe | Cocina Ecuatoriana, Café y Espacio Cultural en Cuenca</title>
+  <meta name="description" content="Casa Yangoe en el Centro Histórico de Cuenca, Ecuador. Gastronomía ecuatoriana con ingredientes agroecológicos, café de origen, mistelas artesanales, comercio justo y música en vivo.">
+  <meta name="theme-color" content="#192A23">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- Barra de navegación principal -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Casa Yangoe Inicio">
+        <span class="brand-name">Casa Yangoe</span>
+        <span class="brand-meta">Cuenca · Ecuador</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#la-casa" class="nav-link">La Casa</a></li>
+          <li><a href="#carta" class="nav-link">La Carta</a></li>
+          <li><a href="#barra" class="nav-link">Barra &amp; Café</a></li>
+          <li><a href="#agenda" class="nav-link">Agenda Cultural</a></li>
+          <li><a href="#ubicacion" class="nav-link">Ubicación</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="status-pill" id="live-status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="status-text">Verificando horario</span>
+        </div>
+        <a href="#reservaciones" class="btn btn-primary btn-sm">Reservar mesa</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Abrir menú de navegación"
+        >
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú móvil -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Navegación móvil">
+        <ul class="mobile-nav-list">
+          <li><a href="#la-casa" class="mobile-nav-link">La Casa</a></li>
+          <li><a href="#carta" class="mobile-nav-link">La Carta</a></li>
+          <li><a href="#barra" class="mobile-nav-link">Barra &amp; Café</a></li>
+          <li><a href="#agenda" class="mobile-nav-link">Agenda Cultural</a></li>
+          <li><a href="#ubicacion" class="mobile-nav-link">Ubicación</a></li>
+          <li><a href="#reservaciones" class="btn btn-primary btn-full">Reservar mesa</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- Hero Editorial Asimétrico -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Benigno Malo 5-16 y Calle Larga · Centro Histórico</p>
+          <h1 class="hero-title">
+            Cocina ecuatoriana de origen en un patio patrimonial.
+          </h1>
+          <p class="hero-lead">
+            Un punto de encuentro en Cuenca donde la gastronomía agroecológica, el café de especialidad, las mistelas artesanales y las expresiones culturales conviven bajo un mismo techo.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#reservaciones" class="btn btn-primary">Reservar una mesa</a>
+            <a href="#carta" class="btn btn-outline">
+              <span>Explorar la carta</span>
+              <svg class="icon-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+              </svg>
+            </a>
+          </div>
+
+          <dl class="hero-metrics">
+            <div class="metric-item">
+              <dt>Horario general</dt>
+              <dd>Lun – Sáb · 09:00 a 22:00</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Viernes culturales</dt>
+              <dd>Música en vivo hasta 23:00</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Origen</dt>
+              <dd>100% Productores Locales</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-media">
+          <figure class="editorial-frame">
+            <img
+              src="assets/hero-courtyard.jpg"
+              alt="Patio interior colonial restaurado de Casa Yangoe en Cuenca con vigas de madera, plantas andinas y mesas de roble"
+              width="1200"
+              height="675"
+              loading="eager"
+            >
+            <figcaption class="frame-caption">
+              <span class="caption-index">01</span>
+              <span>Patio Central · Casa Patrimonial Restaurada</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección La Casa (Propuesta y Filosofía) -->
+    <section class="section section-bordered" id="la-casa">
+      <div class="container split-layout">
+        <div class="split-media">
+          <figure class="editorial-frame">
+            <img
+              src="assets/dish-signature.jpg"
+              alt="Plato de cocina ecuatoriana contemporánea servido en vajilla artesanal de cerámica sobre mesa de lino"
+              width="900"
+              height="900"
+              loading="lazy"
+            >
+            <figcaption class="frame-caption">
+              <span class="caption-index">02</span>
+              <span>Cocina de temporada · Ingredientes agroecológicos</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="split-body">
+          <p class="eyebrow">La Propuesta</p>
+          <h2 class="section-title">
+            Tradición andina, comercio justo y mesa honesta.
+          </h2>
+          <p class="body-text">
+            Casa Yangoe nace como un espacio vivo en el corazón de Cuenca. Trabajamos directamente con familias agricultoras del Azuay y artesanos ecuatorianos para llevar a la mesa ingredientes frescos, libres de agrotóxicos y de temporada.
+          </p>
+          <p class="body-text">
+            Desde nuestros desayunos con pan artesanal de masa madre hasta cenas pausadas en el patio central, cada receta honra los sabores del Ecuador con una mirada contemporánea y respetuosa del entorno.
+          </p>
+
+          <div class="pillars-grid">
+            <article class="pillar-card">
+              <span class="pillar-num">I</span>
+              <h3>Cocina Agroecológica</h3>
+              <p>Hortalizas orgánicas, granos andinos y pesca responsable de temporada.</p>
+            </article>
+            <article class="pillar-card">
+              <span class="pillar-num">II</span>
+              <h3>Galería &amp; Comercio Justo</h3>
+              <p>Textiles, cerámica y productos naturales elaborados por comunidades locales.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección La Carta (Menú Interactivo) -->
+    <section class="section section-surface" id="carta">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <p class="eyebrow">Gastronomía</p>
+            <h2 class="section-title">La Carta de Casa Yangoe</h2>
+          </div>
+          <p class="section-aside">
+            Precios expresados en dólares estadounidenses (USD), incluyen impuestos de ley. Informe a su anfitrión sobre cualquier alergia alimentaria.
+          </p>
+        </div>
+
+        <!-- Controles de filtrado -->
+        <div class="menu-controls" role="region" aria-label="Filtros del menú">
+          <div class="category-tabs" role="tablist" aria-label="Categorías del menú">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-category="desayunos">
+              Desayunos &amp; Café
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="principales">
+              Cocina de Autor
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="piqueos">
+              Piqueos &amp; Compartir
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="bebidas">
+              Bebidas &amp; Mistelas
+            </button>
+          </div>
+
+          <div class="diet-filters" aria-label="Filtro dietético">
+            <button type="button" class="filter-chip is-active" data-diet="all">Todos</button>
+            <button type="button" class="filter-chip" data-diet="veggie">Vegetariano</button>
+            <button type="button" class="filter-chip" data-diet="gf">Sin Gluten</button>
+          </div>
+        </div>
+
+        <!-- Contenedor dinámico del menú -->
+        <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Sección Barra, Café y Mistelas -->
+    <section class="section section-bordered" id="barra">
+      <div class="container split-layout split-reverse">
+        <div class="split-body">
+          <p class="eyebrow">Barra Botánica &amp; Cafetería</p>
+          <h2 class="section-title">
+            Mistelas artesanales, hierbas andinas y café de altura.
+          </h2>
+          <p class="body-text">
+            Nuestra barra celebra los destilados e infusiones del sur del Ecuador. Rescatamos la tradición de las mistelas maceradas con frutas y especias, junto a coctelería de autor con botánicos amazónicos y andinos.
+          </p>
+
+          <ul class="feature-list">
+            <li>
+              <span class="feature-label">Café de Origen</span>
+              <span class="feature-desc">Métodos filtrados V60, Chemex y espresso con granos de Loja y Zamora.</span>
+            </li>
+            <li>
+              <span class="feature-label">Infusiones de la Casa</span>
+              <span class="feature-desc">Horchata cuencana orgánica, cedrón, ataco y hierbaluisa recién cosechada.</span>
+            </li>
+            <li>
+              <span class="feature-label">Cava &amp; Mistelas</span>
+              <span class="feature-desc">Macerados artesanales de mora, maracuyá, rosas y selección de vinos sudamericanos.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="split-media">
+          <figure class="editorial-frame">
+            <img
+              src="assets/drinks-craft.jpg"
+              alt="Cócteles artesanales tipo mistela con botánicos andinos y jarra de café filtrado en barra de piedra"
+              width="900"
+              height="900"
+              loading="lazy"
+            >
+            <figcaption class="frame-caption">
+              <span class="caption-index">03</span>
+              <span>Barra de Mistelas &amp; Café de Especialidad</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Agenda Cultural y Tienda -->
+    <section class="section section-surface" id="agenda">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <p class="eyebrow">Comunidad &amp; Cultura</p>
+            <h2 class="section-title">Agenda en el Patio</h2>
+          </div>
+          <p class="section-aside">
+            Eventos íntimos en nuestro patio central. Recomendamos reservar mesa con anticipación para las noches de música en vivo.
+          </p>
+        </div>
+
+        <div class="events-grid">
+          <article class="event-card">
+            <div class="event-meta">
+              <span class="event-day">Viernes · 19:30</span>
+              <span class="event-tag">Música en Vivo</span>
+            </div>
+            <h3 class="event-title">Sesiones Acústicas en el Patio</h3>
+            <p class="event-desc">
+              Cantautores locales, jazz andino y música latinoamericana en formato íntimo bajo las luces del patio patrimonial.
+            </p>
+            <button type="button" class="text-action js-book-event" data-event="Sesiones Acústicas (Viernes 19:30)">
+              Reservar para esta noche
+            </button>
+          </article>
+
+          <article class="event-card">
+            <div class="event-meta">
+              <span class="event-day">Sábados · 09:30</span>
+              <span class="event-tag">Mercado</span>
+            </div>
+            <h3 class="event-title">Feria Agroecológica &amp; Artesanía</h3>
+            <p class="event-desc">
+              Encuentro directo con productores del Azuay: miel pura, quesos maduros, cacao fino de aroma y textiles hechos a mano.
+            </p>
+            <button type="button" class="text-action js-book-event" data-event="Desayuno de Feria (Sábado 09:30)">
+              Reservar desayuno de sábado
+            </button>
+          </article>
+
+          <article class="event-card">
+            <div class="event-meta">
+              <span class="event-day">Jueves · 18:00</span>
+              <span class="event-tag">Degustación</span>
+            </div>
+            <h3 class="event-title">Cata de Café, Cacao &amp; Mistelas</h3>
+            <p class="event-desc">
+              Recorrido guiado por los aromas de altura del Ecuador con maridaje de chocolates artesanales y mistelas de la casa.
+            </p>
+            <button type="button" class="text-action js-book-event" data-event="Cata Guiada (Jueves 18:00)">
+              Solicitar cupo en cata
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Reservaciones y Contacto Directo -->
+    <section class="section section-bordered" id="reservaciones">
+      <div class="container reservation-layout">
+        <div class="reservation-info" id="ubicacion">
+          <p class="eyebrow">Reservaciones &amp; Visitas</p>
+          <h2 class="section-title">Reserve su mesa en Casa Yangoe</h2>
+          <p class="body-text">
+            Asegure su lugar en nuestro patio central o salón interior. Para grupos mayores a 10 personas o eventos privados, contáctenos directamente por WhatsApp.
+          </p>
+
+          <div class="info-table">
+            <div class="info-row">
+              <span class="info-label">Dirección</span>
+              <span class="info-value">Benigno Malo 5-16 y Calle Larga, Centro Histórico, Cuenca</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Horario</span>
+              <span class="info-value">
+                Lunes a Jueves: 09:00 – 22:00<br>
+                Viernes: 09:00 – 23:00<br>
+                Sábados: 09:00 – 22:00 · Domingos: Cerrado
+              </span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Teléfono / WhatsApp</span>
+              <span class="info-value">
+                <a href="tel:+593962733269">+593 96 273 3269</a>
+              </span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Correo</span>
+              <span class="info-value">
+                <a href="mailto:info@casayangoe.com">info@casayangoe.com</a>
+              </span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Instagram</span>
+              <span class="info-value">
+                <a href="https://www.instagram.com/casayangoe/" target="_blank" rel="noopener noreferrer">@casayangoe</a>
+              </span>
+            </div>
+          </div>
+
+          <div class="map-card">
+            <div class="map-card-header">
+              <span class="map-coords">2.9001° S, 79.0059° W</span>
+              <a
+                href="https://maps.google.com/?q=Benigno+Malo+5-16+y+Calle+Larga+Cuenca+Ecuador"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-action"
+              >
+                Abrir en Google Maps
+              </a>
+            </div>
+            <p class="map-note">
+              A dos cuadras del Parque Calderón y junto al Barranco del río Tomebamba.
+            </p>
+          </div>
+        </div>
+
+        <div class="reservation-form-wrapper">
+          <form class="reservation-form" id="reservation-form" novalidate>
+            <div class="form-header">
+              <h3>Solicitud de Reserva</h3>
+              <span class="form-step-note">Confirmación inmediata vía WhatsApp</span>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="res-name">Nombre completo</label>
+                <input type="text" id="res-name" name="name" placeholder="Ej. Camila Andrade" required autocomplete="name">
+                <span class="field-error" id="err-name" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="res-phone">Teléfono / WhatsApp</label>
+                <input type="tel" id="res-phone" name="phone" placeholder="+593 99 000 0000" required autocomplete="tel">
+                <span class="field-error" id="err-phone" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="res-email">Correo electrónico</label>
+                <input type="email" id="res-email" name="email" placeholder="nombre@correo.com" required autocomplete="email">
+                <span class="field-error" id="err-email" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="res-guests">Número de personas</label>
+                <select id="res-guests" name="guests" required>
+                  <option value="1">1 persona</option>
+                  <option value="2" selected>2 personas</option>
+                  <option value="3">3 personas</option>
+                  <option value="4">4 personas</option>
+                  <option value="5">5 personas</option>
+                  <option value="6">6 personas</option>
+                  <option value="8">7 – 8 personas</option>
+                  <option value="10">9 – 10 personas</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="res-date">Fecha</label>
+                <input type="date" id="res-date" name="date" required>
+                <span class="field-error" id="err-date" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="res-time">Hora</label>
+                <select id="res-time" name="time" required></select>
+                <span class="field-error" id="err-time" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field form-field-full">
+                <label for="res-zone">Ambiente preferido</label>
+                <select id="res-zone" name="zone">
+                  <option value="Patio Central">Patio Central (aire libre y vegetación)</option>
+                  <option value="Salón Interior">Salón Interior Patrimonial</option>
+                  <option value="Barra de Café y Cocteles">Barra de Café y Mistelas</option>
+                </select>
+              </div>
+
+              <div class="form-field form-field-full">
+                <label for="res-notes">Notas o requerimientos especiales (opcional)</label>
+                <textarea id="res-notes" name="notes" rows="3" placeholder="Alergias, celebración especial, preferencia de mesa o evento cultural..."></textarea>
+              </div>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary btn-full">Confirmar solicitud de reserva</button>
+              <p class="form-disclaimer">
+                Al enviar, generaremos su código de reserva y podrá enviarlo directamente al equipo de Casa Yangoe por WhatsApp.
+              </p>
+            </div>
+          </form>
+
+          <!-- Panel de confirmación tras enviar -->
+          <div class="reservation-confirmation" id="reservation-confirmation" hidden aria-live="polite">
+            <div class="confirmation-header">
+              <span class="confirmation-badge">Solicitud Registrada</span>
+              <span class="confirmation-code" id="conf-code">CY-0000</span>
+            </div>
+            <h3>Resumen de su reservación</h3>
+            <p class="body-text">
+              Su solicitud ha sido preparada. Para finalizar y recibir confirmación directa de mesa, envíe este resumen a nuestro WhatsApp oficial.
+            </p>
+            <dl class="confirmation-summary" id="conf-summary"></dl>
+            <div class="confirmation-actions">
+              <a href="#" id="conf-whatsapp-link" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">
+                Enviar confirmación por WhatsApp
+              </a>
+              <button type="button" id="conf-reset-btn" class="btn btn-outline btn-full">
+                Realizar otra reserva
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name">Casa Yangoe</span>
+        <p class="footer-tagline">
+          Gastronomía ecuatoriana agroecológica, café de altura, comercio justo y cultura en el Centro Histórico de Cuenca.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explorar</h4>
+        <ul>
+          <li><a href="#la-casa">La Casa</a></li>
+          <li><a href="#carta">La Carta</a></li>
+          <li><a href="#barra">Barra &amp; Café</a></li>
+          <li><a href="#agenda">Agenda Cultural</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li>Benigno Malo 5-16 y Calle Larga</li>
+          <li><a href="tel:+593962733269">+593 96 273 3269</a></li>
+          <li><a href="mailto:info@casayangoe.com">info@casayangoe.com</a></li>
+          <li><a href="https://www.instagram.com/casayangoe/" target="_blank" rel="noopener noreferrer">Instagram @casayangoe</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; <span id="current-year">2026</span> Casa Yangoe · Cuenca, Ecuador</span>
+      <span>Lun – Sáb · Centro Histórico</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
